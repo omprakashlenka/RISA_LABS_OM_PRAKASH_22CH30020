@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusFest Growth Center</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <div class="brand">CampusFest<span>Growth Center</span></div>
+    <nav id="nav" aria-label="Sections"></nav>
+    <div class="side-foot" id="save-state" role="status"></div>
+  </aside>
+  <div id="stage">
+    <header id="top">
+      <div id="controls"></div>
+      <div class="who"><b>Om Prakash Lenka</b><span>Growth lead</span></div>
+      <button class="ai-btn" data-act="chat-open">AI analyst</button>
+    </header>
+    <div id="banner"></div>
+    <main id="main"><section class="card"><p>Loading the data…</p></section></main>
+  </div>
+</div>
+<aside id="chat" aria-label="AI growth analyst">
+  <header>
+    <div class="line"><h2>AI Growth Analyst</h2>
+      <button class="mini ghost" data-act="chat-toggle-settings">Connection</button>
+      <button class="mini ghost" data-act="chat-clear">Clear</button>
+      <button class="icon" data-act="chat-close" aria-label="Close analyst">✕</button></div>
+    <p id="chat-provider"></p>
+  </header>
+  <div id="chat-settings" hidden></div>
+  <div id="chat-log" aria-live="polite"></div>
+  <form id="chat-form"><textarea id="chat-input" rows="2" placeholder="Ask about this data, or ask for a task" aria-label="Message to the analyst"></textarea><button type="button" id="chat-send" data-act="chat-send">Send</button></form>
+</aside>
+<div id="modal"></div>
+<div id="toast" role="status"></div>
+<div id="tip"></div>
+<script type="application/json" id="data-2025">/*__DATA2025__*/</script>
+<script type="application/json" id="data-2027">/*__DATA2027__*/</script>
+<script>/*__JS__*/</script>
+</body>
+</html>
